@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Taste Restaurant</title>
+
+<style>
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    z-index:1000;
+}
+
+nav h1{
+    color:#d4af37;
+    font-size:22px;
+    font-weight:600;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:400;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1555992336-03a23c1a50e6");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+header h2{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+header a{
+    padding:12px 30px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    font-weight:600;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+header a:hover{
+    background:white;
+}
+
+
+section{
+    padding:80px 60px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:32px;
+    color:#111;
+}
+
+
+#about{
+    background:#f8f8f8;
+    text-align:center;
+    line-height:1.8;
+    color:#444;
+}
+
+
+#menu{
+    background:#111;
+    color:white;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.menu-card{
+    background:#1c1c1c;
+    width:280px;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.5);
+}
+
+.menu-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.menu-card h3{
+    padding:15px;
+    color:#d4af37;
+}
+
+.menu-card p{
+    padding:0 15px 15px;
+    font-size:14px;
+    color:#ccc;
+}
+
+.menu-card:hover{
+    transform:translateY(-10px);
+}
+
+
+#contact{
+    background:#f8f8f8;
+}
+
+.contact-form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.contact-form button{
+    padding:12px;
+    border:none;
+    background:#d4af37;
+    color:black;
+    font-weight:600;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#111;
+    color:white;
+}
+
+
+footer{
+    background:#111;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    nav{
+        padding:15px 20px;
+    }
+    section{
+        padding:60px 20px;
+    }
+    header h2{
+        font-size:35px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+
+<nav>
+    <h1>Royal Taste</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header>
+    <div>
+        <h2>Experience Fine Dining</h2>
+        <p>Where taste meets elegance</p>
+        <a href="#menu">Explore Menu</a>
+    </div>
+</header>
+
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Royal Taste is a premium dining restaurant offering exquisite dishes 
+        crafted with passion and elegance. Our mission is to deliver unforgettable 
+        flavors in a luxurious atmosphere.
+    </p>
+</section>
+
+
+<section id="menu">
+    <h2>Our Special Menu</h2>
+    <div class="menu-container">
+        
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Grilled steak">
+            <h3>Grilled Steak</h3>
+            <p>Perfectly grilled steak served with herbs and special sauce.</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Fresh salad">
+            <h3>Fresh Salad</h3>
+            <p>A healthy mix of fresh vegetables with premium dressing.</p>
+        </div>
+
+        <div class="menu-card">
+            <img src="data:image/jpeg;base64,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" alt="italian pasta">
+            <h3>Italian Pasta</h3>
+            <p>Authentic Italian pasta cooked with rich creamy sauce.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+<footer>
+    © 2026 Royal Taste Restaurant | Designed by Asim
+</footer>
+
+</body>
+</html>
